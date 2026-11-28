@@ -1,0 +1,11 @@
+{
+  "environment": "Node v23.11.0 / jsdom",
+  "panels": 12,
+  "rows": 14,
+  "updates_per_burst": 32,
+  "commits_per_burst": 1,
+  "warmups": 8,
+  "measured": 100,
+  "median_ms": 2.239,
+  "p95_ms": 3.61
+}

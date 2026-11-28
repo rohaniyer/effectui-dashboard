@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6f0"><meta name="description" content="Explore a field survey dashboard built with Effect UI Dashboard.">
+<title>Traverse · Survey overview</title>
+<link rel="stylesheet" href="./survey.css"></head><body>
+<a class="skip" href="#overview">Skip to survey</a>
+<header class="mast"><div class="mast-inner">
+  <a class="wordmark" href="#overview" aria-label="Traverse overview"><svg viewBox="0 0 38 34" width="35" height="32" aria-hidden="true"><path d="M2 26 16 3h7L9 26zm12 0 9-15 4 6-5 9zm10 0 5-8 5 8z" fill="currentColor"/></svg>Traverse</a>
+  <nav aria-label="Page"><a href="#overview">Overview</a><a href="#charts">Charts</a><a href="#daily-log">Field log</a></nav>
+  <button class="inspect" id="open-definition"><span aria-hidden="true">{ }</span> Style guide &amp; JSON</button>
+</div></header>
+<main id="overview" class="shell">
+  <div class="intro"><div><div class="eyeline"><i></i> FIELD TELEMETRY</div><h1>Survey overview<span>.</span></h1></div>
+  <p>West Ridge survey network<br><span>Demonstration dataset · November 2026</span></p></div>
+  <div id="app"></div>
+</main>
+<template id="toolbar-template">
+  <div class="tools"><div class="station-control"><span class="dot"></span><label for="station-filter">Station</label>
+  <select id="station-filter" aria-label="Survey station"><option>All stations</option><option>Basecamp</option><option>Saddle</option><option>Lookout</option></select></div>
+  <div class="theme-control"><label for="theme-filter">Theme</label><select id="theme-filter"></select><button type="button" id="replay-motion" title="Replay chart animations" aria-label="Replay chart animations">↻</button></div>
+  <div class="live-control"><button type="button" id="live-toggle" aria-pressed="false">Start live</button><span id="live-status" role="status">Simulation paused</span></div>
+  <div class="period-control"><span class="dates"></span><div class="segments" role="group" aria-label="Reporting period">
+  <button type="button" data-days="7">7 days</button><button type="button" data-days="14">14 days</button><button type="button" data-days="28">28 days</button></div></div></div>
+</template>
+<template id="atlas-template">
+  <section class="atlas-card" aria-label="Survey station map">
+    <div class="panel-head"><div><p class="kicker">FIELD ATLAS</p><h2>West Ridge transect</h2></div><span class="map-key"><i></i> Survey route</span></div>
+    <div class="terrain">
+      <div class="atlas-grid"></div>
+      <svg class="trail" viewBox="0 0 1000 450" preserveAspectRatio="none" aria-hidden="true"><path d="M0 390 L55 371 86 367 111 334 139 329 173 305 195 311 225 288 239 260 265 249 296 252 335 218 357 219 379 234 402 220 418 193 449 195 475 184 493 158 520 171 551 151 582 157 604 147 633 151 663 129 682 128 711 92 746 96 769 80 799 85 817 73 849 77 879 55 915 57 946 28 1000 18"/></svg>
+      <div class="north" aria-label="North"><b>↑</b>N</div>
+      <button type="button" class="pin pin-a" data-station="Basecamp" aria-label="Filter to Basecamp"><i></i><span>Basecamp</span></button>
+      <button type="button" class="pin pin-b" data-station="Saddle" aria-label="Filter to Saddle"><i></i><span>Saddle</span></button>
+      <button type="button" class="pin pin-c" data-station="Lookout" aria-label="Filter to Lookout"><i></i><span>Lookout</span></button>
+      <span class="grid-note">LOCAL SURVEY GRID</span>
+    </div>
+    <div class="atlas-foot"><span><i class="station-dot"></i><b class="station-summary">3 stations</b></span><span>Illustrative terrain</span></div>
+  </section>
+</template>
+<dialog id="definition-dialog" aria-labelledby="definition-title"><div class="dialog-head"><div><p class="kicker">DEVELOPER VIEW</p><h2 id="definition-title">Dashboard style guide</h2></div><button id="close-definition" aria-label="Close definition">×</button></div>
+<section class="guide-body"><h3 class="guide-name"></h3><p class="guide-description"></p><div class="guide-colors"></div><p class="guide-type"></p>
+<h3>Panel override</h3><p class="guide-override"><i></i> Sampling activity <code></code></p>
+<p>The line keeps its survey-orange accent when the dashboard theme changes.</p></section>
+<details class="definition-source"><summary>Dashboard JSON</summary><pre><code id="definition-code"></code></pre></details><a id="save-definition" download="west-ridge.dashboard.json">Download JSON ↓</a></dialog>
+<footer class="site-foot"><span>Traverse <span class="slash">/</span> West Ridge</span><span>Built with Effect UI Dashboard</span></footer>
+<script type="module" src="/src/main.ts"></script></body></html>

@@ -1,0 +1,37 @@
+{
+  "name": "effect-ui-dashboard",
+  "version": "0.1.0",
+  "type": "module",
+  "files": [
+    "dist",
+    "dashboard.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./element": {
+      "types": "./dist/element.d.ts",
+      "import": "./dist/element.js"
+    },
+    "./effect-ui": {
+      "types": "./dist/effect-ui.d.ts",
+      "import": "./dist/effect-ui.js"
+    },
+    "./style.css": "./dashboard.css"
+  },
+  "peerDependencies": {
+    "effect": "^4.1.6",
+    "@effect/ui": "*"
+  },
+  "devDependencies": {
+    "effect": "4.1.6",
+    "@effect/ui": "https://pkg.pr.new/Effect-TS/ui/@effect/ui@c45c09b"
+  },
+  "description": "Bounded, code-authored dashboards for Effect UI.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "tsc -p tsconfig.json"
+  }
+}

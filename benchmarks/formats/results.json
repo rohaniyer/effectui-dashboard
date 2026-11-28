@@ -1,0 +1,238 @@
+{
+  "encoding": "o200k_base",
+  "tokens_per_second": 60,
+  "corpus_sha256": "7ed91fe0d1fa122eab14e44eeae502bd3609fe3c439477b6cce8ef71cff9beb2",
+  "totals": {
+    "dashboard_json": 1010,
+    "openui_lang": 694,
+    "graph_yaml": 1971,
+    "patch_jsonl": 2093,
+    "component_json": 1202
+  },
+  "scenarios": {
+    "single-kpi": {
+      "dashboard_json": {
+        "tokens": 37,
+        "utf8_bytes": 145,
+        "gzip_bytes": 120,
+        "estimated_output_seconds": 0.617
+      },
+      "openui_lang": {
+        "tokens": 23,
+        "utf8_bytes": 88,
+        "gzip_bytes": 85,
+        "estimated_output_seconds": 0.383
+      },
+      "graph_yaml": {
+        "tokens": 78,
+        "utf8_bytes": 286,
+        "gzip_bytes": 165,
+        "estimated_output_seconds": 1.3
+      },
+      "patch_jsonl": {
+        "tokens": 94,
+        "utf8_bytes": 346,
+        "gzip_bytes": 189,
+        "estimated_output_seconds": 1.567
+      },
+      "component_json": {
+        "tokens": 53,
+        "utf8_bytes": 217,
+        "gzip_bytes": 148,
+        "estimated_output_seconds": 0.883
+      }
+    },
+    "station-ledger": {
+      "dashboard_json": {
+        "tokens": 61,
+        "utf8_bytes": 243,
+        "gzip_bytes": 162,
+        "estimated_output_seconds": 1.017
+      },
+      "openui_lang": {
+        "tokens": 44,
+        "utf8_bytes": 174,
+        "gzip_bytes": 130,
+        "estimated_output_seconds": 0.733
+      },
+      "graph_yaml": {
+        "tokens": 113,
+        "utf8_bytes": 434,
+        "gzip_bytes": 214,
+        "estimated_output_seconds": 1.883
+      },
+      "patch_jsonl": {
+        "tokens": 116,
+        "utf8_bytes": 442,
+        "gzip_bytes": 235,
+        "estimated_output_seconds": 1.933
+      },
+      "component_json": {
+        "tokens": 77,
+        "utf8_bytes": 315,
+        "gzip_bytes": 191,
+        "estimated_output_seconds": 1.283
+      }
+    },
+    "distance-trend": {
+      "dashboard_json": {
+        "tokens": 47,
+        "utf8_bytes": 176,
+        "gzip_bytes": 134,
+        "estimated_output_seconds": 0.783
+      },
+      "openui_lang": {
+        "tokens": 31,
+        "utf8_bytes": 117,
+        "gzip_bytes": 102,
+        "estimated_output_seconds": 0.517
+      },
+      "graph_yaml": {
+        "tokens": 88,
+        "utf8_bytes": 321,
+        "gzip_bytes": 174,
+        "estimated_output_seconds": 1.467
+      },
+      "patch_jsonl": {
+        "tokens": 104,
+        "utf8_bytes": 373,
+        "gzip_bytes": 203,
+        "estimated_output_seconds": 1.733
+      },
+      "component_json": {
+        "tokens": 63,
+        "utf8_bytes": 248,
+        "gzip_bytes": 164,
+        "estimated_output_seconds": 1.05
+      }
+    },
+    "run-health": {
+      "dashboard_json": {
+        "tokens": 88,
+        "utf8_bytes": 324,
+        "gzip_bytes": 204,
+        "estimated_output_seconds": 1.467
+      },
+      "openui_lang": {
+        "tokens": 57,
+        "utf8_bytes": 205,
+        "gzip_bytes": 164,
+        "estimated_output_seconds": 0.95
+      },
+      "graph_yaml": {
+        "tokens": 180,
+        "utf8_bytes": 625,
+        "gzip_bytes": 274,
+        "estimated_output_seconds": 3.0
+      },
+      "patch_jsonl": {
+        "tokens": 195,
+        "utf8_bytes": 687,
+        "gzip_bytes": 296,
+        "estimated_output_seconds": 3.25
+      },
+      "component_json": {
+        "tokens": 110,
+        "utf8_bytes": 426,
+        "gzip_bytes": 239,
+        "estimated_output_seconds": 1.833
+      }
+    },
+    "west-ridge": {
+      "dashboard_json": {
+        "tokens": 398,
+        "utf8_bytes": 1483,
+        "gzip_bytes": 598,
+        "estimated_output_seconds": 6.633
+      },
+      "openui_lang": {
+        "tokens": 294,
+        "utf8_bytes": 1065,
+        "gzip_bytes": 514,
+        "estimated_output_seconds": 4.9
+      },
+      "graph_yaml": {
+        "tokens": 731,
+        "utf8_bytes": 2627,
+        "gzip_bytes": 776,
+        "estimated_output_seconds": 12.183
+      },
+      "patch_jsonl": {
+        "tokens": 737,
+        "utf8_bytes": 2612,
+        "gzip_bytes": 775,
+        "estimated_output_seconds": 12.283
+      },
+      "component_json": {
+        "tokens": 446,
+        "utf8_bytes": 1720,
+        "gzip_bytes": 633,
+        "estimated_output_seconds": 7.433
+      }
+    },
+    "production-shift": {
+      "dashboard_json": {
+        "tokens": 119,
+        "utf8_bytes": 450,
+        "gzip_bytes": 247,
+        "estimated_output_seconds": 1.983
+      },
+      "openui_lang": {
+        "tokens": 82,
+        "utf8_bytes": 307,
+        "gzip_bytes": 197,
+        "estimated_output_seconds": 1.367
+      },
+      "graph_yaml": {
+        "tokens": 234,
+        "utf8_bytes": 839,
+        "gzip_bytes": 324,
+        "estimated_output_seconds": 3.9
+      },
+      "patch_jsonl": {
+        "tokens": 252,
+        "utf8_bytes": 897,
+        "gzip_bytes": 344,
+        "estimated_output_seconds": 4.2
+      },
+      "component_json": {
+        "tokens": 144,
+        "utf8_bytes": 567,
+        "gzip_bytes": 280,
+        "estimated_output_seconds": 2.4
+      }
+    },
+    "twelve-panels": {
+      "dashboard_json": {
+        "tokens": 260,
+        "utf8_bytes": 946,
+        "gzip_bytes": 291,
+        "estimated_output_seconds": 4.333
+      },
+      "openui_lang": {
+        "tokens": 163,
+        "utf8_bytes": 569,
+        "gzip_bytes": 231,
+        "estimated_output_seconds": 2.717
+      },
+      "graph_yaml": {
+        "tokens": 547,
+        "utf8_bytes": 1867,
+        "gzip_bytes": 419,
+        "estimated_output_seconds": 9.117
+      },
+      "patch_jsonl": {
+        "tokens": 595,
+        "utf8_bytes": 2053,
+        "gzip_bytes": 437,
+        "estimated_output_seconds": 9.917
+      },
+      "component_json": {
+        "tokens": 309,
+        "utf8_bytes": 1183,
+        "gzip_bytes": 320,
+        "estimated_output_seconds": 5.15
+      }
+    }
+  }
+}

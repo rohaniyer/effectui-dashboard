@@ -1,0 +1,22 @@
+{
+  "name": "run-health",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview:build": "node build-preview.mjs",
+    "smoke": "node smoke.mjs"
+  },
+  "dependencies": {
+    "effect-ui-dashboard": "workspace:*",
+    "effect": "4.1.6",
+    "@effect/ui": "https://pkg.pr.new/Effect-TS/ui/@effect/ui@c45c09b"
+  },
+  "devDependencies": {
+    "vite": "6.1.0",
+    "esbuild": "0.24.2",
+    "jsdom": "20.0.3"
+  }
+}

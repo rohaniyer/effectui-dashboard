@@ -1,0 +1,14 @@
+node_modules/
+dist/
+benchmarks/browser-dist/
+/artifacts/
+/release/
+.venv/
+.DS_Store
+
+.clonk/
+.playwright-mcp/
+.env
+.env.*
+!.env.example
+__pycache__/

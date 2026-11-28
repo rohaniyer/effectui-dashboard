@@ -1,0 +1,22 @@
+{
+  "name": "dashboard-bench",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bench": "node trials.mjs",
+    "browser": "node build-browser.mjs",
+    "formats": "node formats/generate.mjs && python3 formats/score.py"
+  },
+  "dependencies": {
+    "effect-ui-dashboard": "workspace:*",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "preact": "10.27.1",
+    "d3-selection": "3.0.0",
+    "@openuidev/react-lang": "1.1.1",
+    "zod": "4.1.12",
+    "jsdom": "20.0.3",
+    "esbuild": "0.24.2",
+    "yaml": "2.8.1"
+  }
+}

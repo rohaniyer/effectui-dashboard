@@ -1,0 +1,49 @@
+name: Verify dashboards
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install workspace
+        run: |
+          if test -f pnpm-lock.yaml; then
+            pnpm install --frozen-lockfile
+          else
+            pnpm install --no-frozen-lockfile
+          fi
+      - run: python3 -m pip install -r benchmarks/formats/requirements.txt
+      - run: pnpm release:prepare
+      - name: Verify desktop and mobile chart inspection in Chrome
+        run: |
+          python3 -m pip install selenium==4.29.0
+          python3 tests/chart-browser.py
+      - run: pnpm bench:formats
+      - name: Verify recorded format results
+        run: git diff --exit-code -- benchmarks/formats/samples.json benchmarks/formats/results.json benchmarks/formats/RESULTS.md
+      - name: Run all renderer benchmarks
+        run: pnpm --filter dashboard-bench run bench --save
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-release-candidate
+          path: |
+            release/
+            pnpm-lock.yaml
+            benchmarks/results-jsdom.json
+          if-no-files-found: error

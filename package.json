@@ -1,0 +1,24 @@
+{
+  "name": "effect-ui-dashboards-workspace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p packages/dashboard/tsconfig.json",
+    "build:core": "tsc -p packages/dashboard/tsconfig.core.json",
+    "check": "pnpm build && tsc -p examples/run-health --noEmit && tsc -p tests --noEmit",
+    "test": "pnpm demo:build && node --test tests/*.test.mjs",
+    "dev": "pnpm build && pnpm --filter run-health dev",
+    "bench": "pnpm build:core && pnpm --filter dashboard-bench bench",
+    "bench:browser": "pnpm build && pnpm --filter dashboard-bench browser",
+    "smoke": "pnpm build && pnpm --filter run-health smoke",
+    "demo:build": "pnpm build:core && pnpm --filter run-health preview:build",
+    "bench:formats": "pnpm demo:build && pnpm --filter dashboard-bench formats",
+    "release:prepare": "pnpm check && pnpm test && pnpm smoke && pnpm --filter run-health build && node scripts/package-release.mjs"
+  },
+  "devDependencies": {
+    "effect-ui-dashboard": "workspace:*",
+    "jsdom": "20.0.3",
+    "typescript": "5.9.3"
+  },
+  "packageManager": "pnpm@10.26.0"
+}

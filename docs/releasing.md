@@ -28,6 +28,6 @@ Run the packaged smoke with the locked Puppeteer driver and a windowless Chrome 
 node tests/release-browser.cjs
 ```
 
-After verification, choose the repository's distribution license if publishing as open source. Create a GitHub release from the verified commit, use the included notes, and attach the package, HTML and checksums. The workflow only builds verification artifacts. Publishing and tagging are maintainer actions.
+Release preparation verifies the [MIT license](../LICENSE) in the packed package and standalone demo. Create a GitHub release from the verified commit, use the included notes, and attach the package, HTML and checksums. The workflow only builds verification artifacts. Publishing and tagging are maintainer actions.
 
 [Package metadata](../packages/dashboard/package.json) · [Release notes](../CHANGELOG.md) · [Verification workflow](../.github/workflows/verify.yml)

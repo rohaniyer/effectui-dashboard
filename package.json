@@ -1,6 +1,7 @@
 {
   "name": "effect-ui-dashboards-workspace",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "tsc -p packages/dashboard/tsconfig.json",

@@ -2,6 +2,18 @@
 
 Define a bounded dashboard in TypeScript and render it inside an Effect UI HTML page. The host app supplies Effect and Effect UI, owns the query, and controls filter state.
 
+## Install in your application
+
+Copy the prepared `release/v0.1.0/effect-ui-dashboard-0.1.0.tgz` into your application's package directory. From that directory, with Node 22+ and pnpm 10.26.0, run:
+
+```sh
+pnpm add --save-exact ./effect-ui-dashboard-0.1.0.tgz effect@4.1.6 '@effect/ui@https://pkg.pr.new/Effect-TS/ui/@effect/ui@c45c09b'
+```
+
+The tarball supplies the dashboard. npm supplies the Effect runtime, and pkg.pr.new supplies the separate Effect UI host at upstream commit `c45c09b`. Keep the tarball at this relative path and retain the consumer lockfile for repeat installs.
+
+## Use the dashboard
+
 ```ts
 import { defineDashboard, prepareDashboard } from "effect-ui-dashboard"
 import { DashboardView } from "effect-ui-dashboard/effect-ui"

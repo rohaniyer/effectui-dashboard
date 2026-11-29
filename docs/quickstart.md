@@ -23,12 +23,16 @@ Vite prints the local URL. Edit the panel definition and example rows in [data.t
 
 ## Install in your application
 
-In the same pnpm workspace, add `effect-ui-dashboard` with version `workspace:*`. In a separate project, place the tarball in the project and run the following command using its actual path.
+Copy the prepared `release/v0.1.0/effect-ui-dashboard-0.1.0.tgz` into your application's package directory. From that directory, with Node 22+ and pnpm 10.26.0, run:
 
 ```sh
-pnpm add ./effect-ui-dashboard-0.1.0.tgz effect@4.1.6 '@effect/ui@https://pkg.pr.new/Effect-TS/ui/@effect/ui@c45c09b'
+pnpm add --save-exact ./effect-ui-dashboard-0.1.0.tgz effect@4.1.6 '@effect/ui@https://pkg.pr.new/Effect-TS/ui/@effect/ui@c45c09b'
 ```
 
-The package declares Effect and Effect UI as peer dependencies so it can share the host application's runtime. The example pins the snapshot because upstream APIs can change. React and the other comparison libraries belong to the benchmark workspace. [Upstream snapshot installation](https://github.com/Effect-TS/ui#snapshots)
+The tarball supplies the dashboard. npm supplies the Effect runtime, and pkg.pr.new supplies the separate Effect UI host at upstream commit `c45c09b`. Keep the tarball at this relative path and retain the consumer lockfile for repeat installs.
+
+To build the tarball from a candidate checkout, run `pnpm install --frozen-lockfile` and `pnpm release:prepare` at its root. If a future GitHub release attaches the same versioned tarball, download that asset and use the same install command. [Release and checksum guide](releasing.md)
+
+Within this repository's pnpm workspace, use `workspace:*` for the dashboard. React and the other comparison libraries belong to the benchmark workspace. [Upstream snapshot installation](https://github.com/Effect-TS/ui#snapshots)
 
 [Author a dashboard](authoring.md) · [Mount it on an Effect UI page](effect-ui.md)

@@ -18,6 +18,10 @@ pnpm bench
 
 Release preparation type-checks the package and demo, checks the negative type examples, runs the core and offline interactions, mounts the real Effect UI demo in jsdom, builds the production site and packs the package. The package step checks that every declared public export is present. The workflow also serves the production site to headless Chrome and exercises hover, keyboard and emulated mobile touch. To run that check on a workstation with Chrome, install `selenium==4.29.0` into the Python environment and run `python3 tests/chart-browser.py` after the demo build. The full timing command requires all five renderers. For a browser run, use `pnpm bench:browser`, open the generated HTML and save its results.
 
+## Verify a consumer install
+
+After `pnpm release:prepare`, copy the generated dashboard tarball into a fresh application directory containing a `package.json`. Run the [consumer install command](quickstart.md#install-in-your-application) there, then run the [README example](../README.md) as an ES module. It prints `123`. The same instructions apply to a downloaded tarball once a maintainer attaches it to a GitHub release.
+
 ## Candidate artifacts
 
 Look in `release/v0.1.0/` for the package tarball, demo, notes and `SHA256SUMS`. Run `shasum -a 256 -c SHA256SUMS` in that directory. Open the demo, switch station and period, and inspect the first and last chart points on desktop and touch devices.

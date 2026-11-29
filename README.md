@@ -41,6 +41,16 @@ The preview bundles its data, JavaScript, styles and terrain image into one file
 
 Register the element in your browser entry point and return `DashboardView(h, frame)` from your Effect UI view. Definitions can be saved as JSON. The package checks authored field references at compile time and validates stored definitions and incoming rows at runtime. [Mount the view and connect a query](docs/effect-ui.md)
 
+## Install in your application
+
+Copy the prepared `release/v0.1.0/effect-ui-dashboard-0.1.0.tgz` into your application's package directory. From that directory, with Node 22+ and pnpm 10.26.0, run:
+
+```sh
+pnpm add --save-exact ./effect-ui-dashboard-0.1.0.tgz effect@4.1.6 '@effect/ui@https://pkg.pr.new/Effect-TS/ui/@effect/ui@c45c09b'
+```
+
+The tarball supplies the dashboard. npm supplies the Effect runtime, and pkg.pr.new supplies the separate Effect UI host at upstream commit `c45c09b`. Keep the tarball at this relative path and retain the consumer lockfile for repeat installs.
+
 ## Run the Effect UI application
 
 Use Node 22 or later and pnpm 10.26.0. The workspace pins the Effect runtime and an upstream Effect UI snapshot.
@@ -50,7 +60,7 @@ pnpm install
 pnpm dev
 ```
 
-Open the local address printed by Vite. To use the dashboard in another workspace package, add `"effect-ui-dashboard": "workspace:*"`. For another repository, install the package tarball alongside the two peers. [Installation and compatibility](docs/quickstart.md)
+Open the local address printed by Vite. To use the dashboard in another workspace package, add `"effect-ui-dashboard": "workspace:*"`. [Installation and compatibility](docs/quickstart.md)
 
 ## Measurements
 

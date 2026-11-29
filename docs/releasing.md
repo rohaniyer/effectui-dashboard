@@ -22,12 +22,10 @@ Release preparation type-checks the package and demo, checks the negative type e
 
 Look in `release/v0.1.0/` for the package tarball, demo, notes and `SHA256SUMS`. Run `shasum -a 256 -c SHA256SUMS` in that directory. Open the demo, switch station and period, and inspect the first and last chart points on desktop and touch devices.
 
-To automate that inspection from the workspace root, run the standalone smoke test with Puppeteer. It opens the candidate via a file URL with networking disabled, selects Saddle and seven days, and checks both chart endpoints against the daily log with a mouse and emulated touch. To use an installed Chrome on macOS:
+Run the packaged smoke with the locked Puppeteer driver and a windowless Chrome for Testing Headless Shell. Set `CHROME_HEADLESS_SHELL` to the shell executable if it is outside Puppeteer’s cache. The test disables networking, selects Saddle and seven days, and compares both chart endpoints to the ledger with mouse and emulated touch.
 
 ```sh
-smoke_dir=$(mktemp -d)
-PUPPETEER_SKIP_DOWNLOAD=true npm install --prefix "$smoke_dir" puppeteer@23.11.1
-NODE_PATH="$smoke_dir/node_modules" CHROME_BIN="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" node tests/release-browser.cjs
+node tests/release-browser.cjs
 ```
 
 After verification, choose the repository's distribution license if publishing as open source. Create a GitHub release from the verified commit, use the included notes, and attach the package, HTML and checksums. The workflow only builds verification artifacts. Publishing and tagging are maintainer actions.

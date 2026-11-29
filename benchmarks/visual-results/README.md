@@ -18,10 +18,12 @@ From the workspace root with the built dashboard package and Traverse browser fr
 
 ```sh
 deps=$(mktemp -d)
-npm install --prefix "$deps" --save-exact echarts@5.6.0 esbuild@0.24.2 puppeteer-core@24.31.0 react@19.1.1 react-dom@19.1.1 react-grid-layout@1.5.4
+npm install --prefix "$deps" --save-exact echarts@5.6.0 esbuild@0.25.12 puppeteer-core@25.19.0 react@19.1.1 react-dom@19.1.1 react-grid-layout@1.5.4
 NODE_PATH="$deps/node_modules" node benchmarks/visual-results/run-grid.cjs
 NODE_PATH="$deps/node_modules" node benchmarks/visual-results/run-line.cjs
 python3 benchmarks/visual-results/plot.py
 ```
 
 The Python renderer uses Matplotlib, NumPy and Pillow, cross-checks archived summaries and sample counts, and verifies the PNGs. The original workload reproduction steps and limitations are in the [benchmark report](../REPORT.md).
+
+The archived samples retain their original tool versions. The reproduction commands use the security-updated build and browser tooling; new timings constitute a separate run.

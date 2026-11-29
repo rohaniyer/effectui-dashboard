@@ -1,0 +1,65 @@
+--- a/packages/dashboard/src/projection.ts
++++ b/packages/dashboard/src/projection.ts
+@@ -43,6 +43,7 @@
+   key: string
+   numeric: boolean
+   retain: number
++  heat: boolean
+   sum: boolean
+ }
+ const plans = new WeakMap<CheckedSpec, readonly FieldPlan[]>()
+@@ -52,7 +53,7 @@
+   const existing = plans.get(spec)
+   if (existing) return existing
+   const fields = new Map(Object.entries(spec.fields).map(([key, kind]) =>
+-    [key, { key, numeric: kind === "number", retain: 0, sum: false } as FieldPlan]))
++    [key, { key, numeric: kind === "number", retain: 0, heat: false, sum: false } as FieldPlan]))
+   function retain(key: string, count = limits.rows as number) {
+     const field = fields.get(key)!
+     field.retain = Math.max(field.retain, count)
+@@ -64,7 +65,8 @@
+         for (const key of panel.series) fields.get(key)!.sum = true
+         break
+       case "histogram": retain(panel.field); break
+-      case "line": case "heatmap": retain(panel.x); retain(panel.y); break
++      case "heatmap": fields.get(panel.x)!.heat = true; fields.get(panel.y)!.heat = true; break
++      case "line": retain(panel.x); retain(panel.y); break
+       case "scatter": retain(panel.x); retain(panel.y); retain(panel.label); break
+       case "stacked": retain(panel.x); for (const key of panel.series) retain(key); break
+       case "custom": case "table":
+@@ -80,8 +82,11 @@
+   require_value(Array.isArray(input) && input.length <= limits.rows, "expected an array of up to " + limits.rows + " rows")
+   const columns = new Map<string, Cell[]>()
+   const sums = new Map<string, number>()
+-  for (const { key, numeric, retain, sum: needsSum } of fieldPlan(spec)) {
+-    const length = Math.min(retain, input.length)
++  for (const { key, numeric, retain, heat, sum: needsSum } of fieldPlan(spec)) {
++    // A shared prefix/full-column consumer keeps its original indexing.
++    const tailOnly = heat && retain === 0
++    const start = tailOnly ? Math.max(0, input.length - limits.heat_cells) : 0
++    const length = heat ? input.length - start : Math.min(retain, input.length)
+     const values: Cell[] = new Array(length)
+     let sum = 0
+     for (let i = 0; i < input.length; i++) {
+@@ -94,7 +99,7 @@
+         if (needsSum) sum += value
+       } else if (typeof value !== "string" || value.length > limits.text_chars)
+         throw new DashboardError("invalid text at row " + i + "." + key)
+-      if (i < length) values[i] = value
++      if (i >= start && i - start < length) values[i - start] = value
+     }
+     columns.set(key, values)
+     if (needsSum) sums.set(key, sum)
+@@ -179,10 +184,10 @@
+         const items = []
+         let low = 0, high = 0
+         for (let i = Math.max(0, data.count - limits.heat_cells); i < data.count; i++) {
+-          const value = ys[i]!
++          const value = ys[i - (data.count - ys.length)]!
+           low = items.length ? Math.min(low, value) : value
+           high = items.length ? Math.max(high, value) : value
+-          items.push(Object.freeze({ label: xs[i]!, value }))
++          items.push(Object.freeze({ label: xs[i - (data.count - xs.length)]!, value }))
+         }
+         return Object.freeze({ kind: "heatmap", ...theme, title: panel.title, measure: panel.y, columns: panel.columns,
+           items: Object.freeze(items), low, high, rowCount: data.count })

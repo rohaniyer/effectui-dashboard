@@ -2,6 +2,7 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import os
 from threading import Thread
 
 from selenium import webdriver
@@ -14,6 +15,10 @@ if not (dist / "index.html").is_file():
     raise RuntimeError("Build the run-health example before running the browser test")
 
 options = webdriver.ChromeOptions()
+if shell := os.environ.get("CHROME_HEADLESS_SHELL"):
+    if Path(shell).name not in {"chrome-headless-shell", "chrome-headless-shell.exe"}:
+        raise ValueError("Expected a windowless Chrome Headless Shell executable")
+    options.binary_location = shell
 options.add_argument("--headless=new")
 options.add_argument("--window-size=1280,900")
 with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(dist))) as server:

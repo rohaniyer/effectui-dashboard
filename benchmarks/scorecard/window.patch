@@ -1,0 +1,29 @@
+--- a/packages/dashboard/src/projection.ts
++++ b/packages/dashboard/src/projection.ts
+@@ -144,10 +144,24 @@
+ export interface ProjectionOptions { readonly plotWidth?: number }
+ export function prepareDashboard(spec: CheckedSpec, input: unknown, options: ProjectionOptions = {}): Snapshot {
+   assert_checked(spec)
++  const budget = pointBudget(options)
++  return project(spec, read_data(spec, input), budget)
++}
++
++// Own validated primitive columns; only this function closes over the data.
++export function captureWindow(spec: CheckedSpec, input: unknown) {
++  assert_checked(spec)
++  const data = read_data(spec, input)
++  return (options: ProjectionOptions = {}) => project(spec, data, pointBudget(options))
++}
++
++function pointBudget(options: ProjectionOptions) {
+   const width = options.plotWidth
+   require_value(width === undefined || (Number.isFinite(width) && width >= 0), "invalid plot width")
+-  const budget = width === undefined ? limits.chart_points : Math.min(limits.chart_points, Math.max(4, 2 * Math.floor(width / 6)))
+-  const data = read_data(spec, input)
++  return width === undefined ? limits.chart_points : Math.min(limits.chart_points, Math.max(4, 2 * Math.floor(width / 6)))
++}
++
++function project(spec: CheckedSpec, data: Data, budget: number): Snapshot {
+   const panels = spec.panels.map((panel): PanelFrame => {
+     const theme = { ...(panel.theme && { theme: panel.theme }), ...(panel.renderer && { renderer: panel.renderer }) }
+     switch (panel.kind) {

@@ -1,4 +1,4 @@
-// Install echarts@5.6.0, esbuild@0.24.2 and puppeteer-core@24.31.0 in an isolated directory.
+// Install echarts@5.6.0, esbuild@0.25.12 and puppeteer-core@25.19.0 in an isolated directory.
 // Run NODE_PATH=<directory>/node_modules node benchmarks/visual-results/run-line.cjs
 const {buildSync}=require("esbuild")
 const puppeteer=require("puppeteer-core")

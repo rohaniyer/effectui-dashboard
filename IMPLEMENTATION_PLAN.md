@@ -27,3 +27,7 @@ Dashboard authors can use the optimized projection and renderer from a verified 
 - The checked-in `release/v0.1.0/traverse-demo.html` is the starting baseline. Preserve a copy and its hash before rebuilding release artifacts.
 - Keep the public API and existing chart designs. The visual change is scoped to live-source feedback. Success depends on rendering parity and repeatable measurements, with no prescribed renderer ranking.
 - Use the workspace’s declared `pnpm check` and `pnpm test` scripts. Report OpenUI and full Effect UI host coverage only for runs that exercised them.
+
+## Local scorecard experiments
+
+Evaluate the private validated-window and bounded heatmap-tail prototypes separately against commit `7d9f1b7`. Keep the shipping package intact until a candidate meets all safety and performance gates. Review the local [scorecard](benchmarks/scorecard/results/README.md), relative plots and raw evidence in the repository or a pull request.

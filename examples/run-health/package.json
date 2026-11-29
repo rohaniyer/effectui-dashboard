@@ -15,8 +15,8 @@
     "@effect/ui": "https://pkg.pr.new/Effect-TS/ui/@effect/ui@c45c09b"
   },
   "devDependencies": {
-    "vite": "6.1.0",
-    "esbuild": "0.24.2",
+    "vite": "6.4.6",
+    "esbuild": "0.25.12",
     "jsdom": "20.0.3"
   }
 }

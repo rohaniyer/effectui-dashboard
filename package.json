@@ -13,7 +13,8 @@
     "smoke": "pnpm build && pnpm --filter run-health smoke",
     "demo:build": "pnpm build:core && pnpm --filter run-health preview:build",
     "bench:formats": "pnpm demo:build && pnpm --filter dashboard-bench formats",
-    "release:prepare": "pnpm check && pnpm test && pnpm smoke && pnpm --filter run-health build && node scripts/package-release.mjs"
+    "release:prepare": "pnpm check && pnpm test && pnpm smoke && pnpm --filter run-health build && node scripts/package-release.mjs",
+    "scorecard": "pnpm install --frozen-lockfile && node benchmarks/scorecard/run.mjs"
   },
   "devDependencies": {
     "effect-ui-dashboard": "workspace:*",

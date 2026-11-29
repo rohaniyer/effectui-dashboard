@@ -1,14 +1,10 @@
 // Exercise the standalone release file with Chrome's network disabled.
-const puppeteer = require("puppeteer")
 const { resolve } = require("node:path")
 const { pathToFileURL } = require("node:url")
 
 async function verify() {
-  const browser = await puppeteer.launch({
-    executablePath: process.env.CHROME_BIN,
-    pipe: true,
-    args: ["--force-prefers-reduced-motion"],
-  })
+  const { launchShell } = await import("../benchmarks/scorecard/browser.mjs")
+  const browser = await launchShell()
   try {
     const page = await browser.newPage()
     const errors = []

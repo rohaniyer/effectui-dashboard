@@ -35,7 +35,8 @@ function categories(h, p, index) {
       p.kind === "bar" && h("span", { ...cls("dashboard-bar-track"), style: { "--zero": "0%" } },
         h("i", { ...cls("dashboard-bar-fill"), style: { left: "0%", width: percent(item.value, max) } })))
   })
-  const resting = heat ? p.items[0].label + " – " + p.items.at(-1).label : p.kind === "donut" ? "Share of total" : "Total · " + format(p.total)
+  const resting = heat ? p.items[0].label + " – " + p.items.at(-1).label +
+      (p.rowCount > p.items.length ? " · latest " + p.items.length + " of " + p.rowCount : "") : p.kind === "donut" ? "Share of total" : "Total · " + format(p.total)
   const reading = active ? active.label + " · " + format(active.value) + (heat ? " " + p.measure : "") : resting
   return h("div", cls("dashboard-chart"), ring,
     h("div", { ...cls("dashboard-marks"), style: heat ? { gridTemplateColumns: "repeat(" + p.columns + ", minmax(0,1fr))" } : undefined }, buttons),

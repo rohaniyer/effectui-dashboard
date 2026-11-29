@@ -1,0 +1,1045 @@
+{
+  "baseCommit": "17dc4f09dbd10373f5a8f7a51531298caa5edfb3",
+  "browserVersion": "HeadlessChrome/158.0.8127.88",
+  "cpu": "Apple M3 Pro",
+  "kernel": "23.5.0",
+  "arch": "arm64",
+  "blocks": 20,
+  "seed": 11371,
+  "bundles": {
+    "element": {
+      "bytes": 42864,
+      "sha256": "eac1d32ea36ab3a4d8c61a67a527eed2f2e119ac3505f218df4eb24451d5b4f7"
+    },
+    "preact": {
+      "bytes": 40693,
+      "sha256": "dd498be500eaab633c2dcda16b797f619cf46f5b3b614ad2bc0ef0125e9b3348"
+    },
+    "react": {
+      "bytes": 216395,
+      "sha256": "3bf594dfa8abcbd9ed344ba98d70729143c1b67f4812fb833f3be9007a9960f9"
+    },
+    "openui": {
+      "bytes": 774411,
+      "sha256": "298c33e26f740a6f482ae42de967c753a7a4533b039e87a6426a3b53a7c02f77"
+    },
+    "d3": {
+      "bytes": 43353,
+      "sha256": "104390cc3741c2a2dfd24285bbfda353576c3896cd457dd2b2bf0853cfdb8186"
+    }
+  },
+  "stats": {
+    "element": {
+      "navigation": {
+        "median": 27.900000005960464,
+        "p95": 31.399999976158142
+      },
+      "mount": {
+        "median": 10.800000011920929,
+        "p95": 11.399999976158142
+      },
+      "filter": {
+        "median": 3.0499999821186066,
+        "p95": 3.199999988079071
+      },
+      "mountFrame": {
+        "median": 10.849999994039536,
+        "p95": 11.5
+      },
+      "filterFrame": {
+        "median": 11.599999964237213,
+        "p95": 16.399999976158142
+      }
+    },
+    "preact": {
+      "navigation": {
+        "median": 28.099999994039536,
+        "p95": 31.30000001192093
+      },
+      "mount": {
+        "median": 10.799999982118607,
+        "p95": 11.699999988079071
+      },
+      "filter": {
+        "median": 4.5999999940395355,
+        "p95": 4.899999976158142
+      },
+      "mountFrame": {
+        "median": 10.849999994039536,
+        "p95": 11.800000011920929
+      },
+      "filterFrame": {
+        "median": 15.200000017881393,
+        "p95": 19.799999952316284
+      }
+    },
+    "react": {
+      "navigation": {
+        "median": 44.69999998807907,
+        "p95": 48.39999997615814
+      },
+      "mount": {
+        "median": 13.449999988079071,
+        "p95": 14.200000047683716
+      },
+      "filter": {
+        "median": 4.900000035762787,
+        "p95": 5.199999988079071
+      },
+      "mountFrame": {
+        "median": 13.549999982118607,
+        "p95": 14.300000011920929
+      },
+      "filterFrame": {
+        "median": 14.850000023841858,
+        "p95": 18.099999964237213
+      }
+    },
+    "openui": {
+      "navigation": {
+        "median": 76.44999998807907,
+        "p95": 80.40000003576279
+      },
+      "mount": {
+        "median": 18.30000004172325,
+        "p95": 18.900000035762787
+      },
+      "filter": {
+        "median": 4.450000017881393,
+        "p95": 5.100000023841858
+      },
+      "mountFrame": {
+        "median": 18.500000029802322,
+        "p95": 19
+      },
+      "filterFrame": {
+        "median": 10.949999988079071,
+        "p95": 17.5
+      }
+    },
+    "d3": {
+      "navigation": {
+        "median": 29,
+        "p95": 33.09999996423721
+      },
+      "mount": {
+        "median": 12.5,
+        "p95": 13.5
+      },
+      "filter": {
+        "median": 5.0999999940395355,
+        "p95": 5.600000023841858
+      },
+      "mountFrame": {
+        "median": 12.550000011920929,
+        "p95": 13.5
+      },
+      "filterFrame": {
+        "median": 12.950000017881393,
+        "p95": 19.600000023841858
+      }
+    }
+  },
+  "samples": [
+    {
+      "block": 0,
+      "name": "element",
+      "navigation": 33.60000002384186,
+      "mount": 10.900000035762787,
+      "filter": 3.800000011920929,
+      "mountFrame": 11,
+      "filterFrame": 9.800000011920929
+    },
+    {
+      "block": 0,
+      "name": "d3",
+      "navigation": 32,
+      "mount": 13,
+      "filter": 4.699999988079071,
+      "mountFrame": 13.100000023841858,
+      "filterFrame": 12
+    },
+    {
+      "block": 0,
+      "name": "preact",
+      "navigation": 25,
+      "mount": 10.899999976158142,
+      "filter": 4.799999952316284,
+      "mountFrame": 10.899999976158142,
+      "filterFrame": 11.199999988079071
+    },
+    {
+      "block": 0,
+      "name": "react",
+      "navigation": 44.80000001192093,
+      "mount": 13.5,
+      "filter": 4.799999952316284,
+      "mountFrame": 13.599999964237213,
+      "filterFrame": 18.099999964237213
+    },
+    {
+      "block": 0,
+      "name": "openui",
+      "navigation": 69.80000001192093,
+      "mount": 16.700000047683716,
+      "filter": 4.200000047683716,
+      "mountFrame": 16.900000035762787,
+      "filterFrame": 10.100000023841858
+    },
+    {
+      "block": 1,
+      "name": "react",
+      "navigation": 41.10000002384186,
+      "mount": 11.100000023841858,
+      "filter": 4.800000011920929,
+      "mountFrame": 11.200000047683716,
+      "filterFrame": 10.5
+    },
+    {
+      "block": 1,
+      "name": "element",
+      "navigation": 25,
+      "mount": 10,
+      "filter": 3,
+      "mountFrame": 10,
+      "filterFrame": 12.200000047683716
+    },
+    {
+      "block": 1,
+      "name": "preact",
+      "navigation": 24.69999998807907,
+      "mount": 10.800000011920929,
+      "filter": 5.099999964237213,
+      "mountFrame": 10.899999976158142,
+      "filterFrame": 20.19999998807907
+    },
+    {
+      "block": 1,
+      "name": "d3",
+      "navigation": 28.899999976158142,
+      "mount": 10.399999976158142,
+      "filter": 5.100000023841858,
+      "mountFrame": 10.600000023841858,
+      "filterFrame": 16.69999998807907
+    },
+    {
+      "block": 1,
+      "name": "openui",
+      "navigation": 69.59999996423721,
+      "mount": 17.5,
+      "filter": 4.099999964237213,
+      "mountFrame": 17.600000023841858,
+      "filterFrame": 10
+    },
+    {
+      "block": 2,
+      "name": "react",
+      "navigation": 48.799999952316284,
+      "mount": 13.5,
+      "filter": 4.900000035762787,
+      "mountFrame": 13.700000047683716,
+      "filterFrame": 14.900000035762787
+    },
+    {
+      "block": 2,
+      "name": "preact",
+      "navigation": 24.5,
+      "mount": 10.100000023841858,
+      "filter": 4.100000023841858,
+      "mountFrame": 10.199999988079071,
+      "filterFrame": 17.5
+    },
+    {
+      "block": 2,
+      "name": "d3",
+      "navigation": 33.89999997615814,
+      "mount": 13.600000023841858,
+      "filter": 5.299999952316284,
+      "mountFrame": 13.700000047683716,
+      "filterFrame": 11.599999964237213
+    },
+    {
+      "block": 2,
+      "name": "openui",
+      "navigation": 79,
+      "mount": 18.599999964237213,
+      "filter": 4.5,
+      "mountFrame": 18.69999998807907,
+      "filterFrame": 15.5
+    },
+    {
+      "block": 2,
+      "name": "element",
+      "navigation": 29.5,
+      "mount": 9.600000023841858,
+      "filter": 3.199999988079071,
+      "mountFrame": 9.600000023841858,
+      "filterFrame": 9.300000011920929
+    },
+    {
+      "block": 3,
+      "name": "preact",
+      "navigation": 28.600000023841858,
+      "mount": 11.900000035762787,
+      "filter": 4.899999976158142,
+      "mountFrame": 12.100000023841858,
+      "filterFrame": 16.19999998807907
+    },
+    {
+      "block": 3,
+      "name": "d3",
+      "navigation": 33.09999996423721,
+      "mount": 13.5,
+      "filter": 4.800000011920929,
+      "mountFrame": 13.5,
+      "filterFrame": 11.899999976158142
+    },
+    {
+      "block": 3,
+      "name": "openui",
+      "navigation": 76.19999998807907,
+      "mount": 18.599999964237213,
+      "filter": 4.600000023841858,
+      "mountFrame": 18.69999998807907,
+      "filterFrame": 17.19999998807907
+    },
+    {
+      "block": 3,
+      "name": "element",
+      "navigation": 30.899999976158142,
+      "mount": 11.100000023841858,
+      "filter": 3.100000023841858,
+      "mountFrame": 11.200000047683716,
+      "filterFrame": 8.900000035762787
+    },
+    {
+      "block": 3,
+      "name": "react",
+      "navigation": 45.19999998807907,
+      "mount": 13.5,
+      "filter": 4.900000035762787,
+      "mountFrame": 13.600000023841858,
+      "filterFrame": 17
+    },
+    {
+      "block": 4,
+      "name": "react",
+      "navigation": 46.30000001192093,
+      "mount": 14,
+      "filter": 5,
+      "mountFrame": 14.199999988079071,
+      "filterFrame": 14.5
+    },
+    {
+      "block": 4,
+      "name": "openui",
+      "navigation": 76.30000001192093,
+      "mount": 18.69999998807907,
+      "filter": 4.600000023841858,
+      "mountFrame": 18.80000001192093,
+      "filterFrame": 11.200000047683716
+    },
+    {
+      "block": 4,
+      "name": "d3",
+      "navigation": 29.100000023841858,
+      "mount": 12,
+      "filter": 4.800000011920929,
+      "mountFrame": 12,
+      "filterFrame": 15
+    },
+    {
+      "block": 4,
+      "name": "element",
+      "navigation": 26.100000023841858,
+      "mount": 10.699999988079071,
+      "filter": 2.899999976158142,
+      "mountFrame": 10.799999952316284,
+      "filterFrame": 18.80000001192093
+    },
+    {
+      "block": 4,
+      "name": "preact",
+      "navigation": 28.099999964237213,
+      "mount": 11.099999964237213,
+      "filter": 4.5,
+      "mountFrame": 11.199999988079071,
+      "filterFrame": 10.200000047683716
+    },
+    {
+      "block": 5,
+      "name": "element",
+      "navigation": 29.299999952316284,
+      "mount": 11.099999964237213,
+      "filter": 2.899999976158142,
+      "mountFrame": 11.099999964237213,
+      "filterFrame": 11.199999988079071
+    },
+    {
+      "block": 5,
+      "name": "react",
+      "navigation": 42.19999998807907,
+      "mount": 12.399999976158142,
+      "filter": 4.899999976158142,
+      "mountFrame": 12.599999964237213,
+      "filterFrame": 10.5
+    },
+    {
+      "block": 5,
+      "name": "openui",
+      "navigation": 71.59999996423721,
+      "mount": 17.899999976158142,
+      "filter": 4.199999988079071,
+      "mountFrame": 18,
+      "filterFrame": 10.099999964237213
+    },
+    {
+      "block": 5,
+      "name": "preact",
+      "navigation": 30.099999964237213,
+      "mount": 10.699999988079071,
+      "filter": 4.600000023841858,
+      "mountFrame": 10.800000011920929,
+      "filterFrame": 15.800000011920929
+    },
+    {
+      "block": 5,
+      "name": "d3",
+      "navigation": 26.80000001192093,
+      "mount": 12.400000035762787,
+      "filter": 4.800000011920929,
+      "mountFrame": 12.600000023841858,
+      "filterFrame": 15.5
+    },
+    {
+      "block": 6,
+      "name": "preact",
+      "navigation": 25.400000035762787,
+      "mount": 10.700000047683716,
+      "filter": 4.800000011920929,
+      "mountFrame": 10.700000047683716,
+      "filterFrame": 10.599999964237213
+    },
+    {
+      "block": 6,
+      "name": "openui",
+      "navigation": 83.5,
+      "mount": 18.80000001192093,
+      "filter": 5.400000035762787,
+      "mountFrame": 18.900000035762787,
+      "filterFrame": 12.5
+    },
+    {
+      "block": 6,
+      "name": "react",
+      "navigation": 44,
+      "mount": 13.100000023841858,
+      "filter": 5.300000011920929,
+      "mountFrame": 13.199999988079071,
+      "filterFrame": 17.69999998807907
+    },
+    {
+      "block": 6,
+      "name": "element",
+      "navigation": 25,
+      "mount": 9.300000011920929,
+      "filter": 3,
+      "mountFrame": 9.399999976158142,
+      "filterFrame": 14.899999976158142
+    },
+    {
+      "block": 6,
+      "name": "d3",
+      "navigation": 31.600000023841858,
+      "mount": 12.600000023841858,
+      "filter": 5.199999988079071,
+      "mountFrame": 12.800000011920929,
+      "filterFrame": 12.300000011920929
+    },
+    {
+      "block": 7,
+      "name": "element",
+      "navigation": 26.80000001192093,
+      "mount": 10.900000035762787,
+      "filter": 3.099999964237213,
+      "mountFrame": 10.900000035762787,
+      "filterFrame": 11.599999964237213
+    },
+    {
+      "block": 7,
+      "name": "d3",
+      "navigation": 31.399999976158142,
+      "mount": 12.199999988079071,
+      "filter": 5.099999964237213,
+      "mountFrame": 12.300000011920929,
+      "filterFrame": 13.699999988079071
+    },
+    {
+      "block": 7,
+      "name": "openui",
+      "navigation": 78.90000003576279,
+      "mount": 18.900000035762787,
+      "filter": 4.599999964237213,
+      "mountFrame": 19,
+      "filterFrame": 11
+    },
+    {
+      "block": 7,
+      "name": "react",
+      "navigation": 44.90000003576279,
+      "mount": 14.200000047683716,
+      "filter": 5.099999964237213,
+      "mountFrame": 14.300000011920929,
+      "filterFrame": 16.19999998807907
+    },
+    {
+      "block": 7,
+      "name": "preact",
+      "navigation": 31.899999976158142,
+      "mount": 11.699999988079071,
+      "filter": 4.699999988079071,
+      "mountFrame": 11.800000011920929,
+      "filterFrame": 14
+    },
+    {
+      "block": 8,
+      "name": "openui",
+      "navigation": 79.19999998807907,
+      "mount": 19,
+      "filter": 4.199999988079071,
+      "mountFrame": 19.200000047683716,
+      "filterFrame": 10.399999976158142
+    },
+    {
+      "block": 8,
+      "name": "d3",
+      "navigation": 32.19999998807907,
+      "mount": 12.799999952316284,
+      "filter": 5.600000023841858,
+      "mountFrame": 13,
+      "filterFrame": 12.400000035762787
+    },
+    {
+      "block": 8,
+      "name": "preact",
+      "navigation": 31.19999998807907,
+      "mount": 10.199999988079071,
+      "filter": 4.5,
+      "mountFrame": 10.300000011920929,
+      "filterFrame": 14.200000047683716
+    },
+    {
+      "block": 8,
+      "name": "react",
+      "navigation": 48.39999997615814,
+      "mount": 13.599999964237213,
+      "filter": 5,
+      "mountFrame": 13.799999952316284,
+      "filterFrame": 14.800000011920929
+    },
+    {
+      "block": 8,
+      "name": "element",
+      "navigation": 31.30000001192093,
+      "mount": 11.400000035762787,
+      "filter": 3.100000023841858,
+      "mountFrame": 11.600000023841858,
+      "filterFrame": 9.199999988079071
+    },
+    {
+      "block": 9,
+      "name": "react",
+      "navigation": 48.30000001192093,
+      "mount": 14.300000011920929,
+      "filter": 4.699999988079071,
+      "mountFrame": 14.5,
+      "filterFrame": 15.799999952316284
+    },
+    {
+      "block": 9,
+      "name": "preact",
+      "navigation": 28.400000035762787,
+      "mount": 10.5,
+      "filter": 4.199999988079071,
+      "mountFrame": 10.599999964237213,
+      "filterFrame": 16.5
+    },
+    {
+      "block": 9,
+      "name": "d3",
+      "navigation": 26.19999998807907,
+      "mount": 11.899999976158142,
+      "filter": 5.200000047683716,
+      "mountFrame": 12,
+      "filterFrame": 19.600000023841858
+    },
+    {
+      "block": 9,
+      "name": "element",
+      "navigation": 27.099999964237213,
+      "mount": 9.899999976158142,
+      "filter": 3,
+      "mountFrame": 10,
+      "filterFrame": 11.599999964237213
+    },
+    {
+      "block": 9,
+      "name": "openui",
+      "navigation": 71.59999996423721,
+      "mount": 18.19999998807907,
+      "filter": 4.300000011920929,
+      "mountFrame": 18.30000001192093,
+      "filterFrame": 10.899999976158142
+    },
+    {
+      "block": 10,
+      "name": "openui",
+      "navigation": 72.10000002384186,
+      "mount": 17.80000001192093,
+      "filter": 4.199999988079071,
+      "mountFrame": 18,
+      "filterFrame": 10.100000023841858
+    },
+    {
+      "block": 10,
+      "name": "d3",
+      "navigation": 26.19999998807907,
+      "mount": 11.599999964237213,
+      "filter": 5.399999976158142,
+      "mountFrame": 11.699999988079071,
+      "filterFrame": 11
+    },
+    {
+      "block": 10,
+      "name": "preact",
+      "navigation": 28.100000023841858,
+      "mount": 10.199999988079071,
+      "filter": 4.599999964237213,
+      "mountFrame": 10.399999976158142,
+      "filterFrame": 16.399999976158142
+    },
+    {
+      "block": 10,
+      "name": "element",
+      "navigation": 29.099999964237213,
+      "mount": 10.599999964237213,
+      "filter": 3.100000023841858,
+      "mountFrame": 10.699999988079071,
+      "filterFrame": 9.199999988079071
+    },
+    {
+      "block": 10,
+      "name": "react",
+      "navigation": 43.700000047683716,
+      "mount": 13,
+      "filter": 5,
+      "mountFrame": 13,
+      "filterFrame": 11
+    },
+    {
+      "block": 11,
+      "name": "d3",
+      "navigation": 27.80000001192093,
+      "mount": 12.5,
+      "filter": 5,
+      "mountFrame": 12.5,
+      "filterFrame": 13.700000047683716
+    },
+    {
+      "block": 11,
+      "name": "react",
+      "navigation": 46.5,
+      "mount": 13.899999976158142,
+      "filter": 5.099999964237213,
+      "mountFrame": 14.100000023841858,
+      "filterFrame": 14
+    },
+    {
+      "block": 11,
+      "name": "openui",
+      "navigation": 77,
+      "mount": 18.899999976158142,
+      "filter": 4.899999976158142,
+      "mountFrame": 19,
+      "filterFrame": 14.899999976158142
+    },
+    {
+      "block": 11,
+      "name": "element",
+      "navigation": 27.5,
+      "mount": 9.300000011920929,
+      "filter": 3.100000023841858,
+      "mountFrame": 9.399999976158142,
+      "filterFrame": 13.100000023841858
+    },
+    {
+      "block": 11,
+      "name": "preact",
+      "navigation": 27.5,
+      "mount": 11.699999988079071,
+      "filter": 4.699999988079071,
+      "mountFrame": 11.799999952316284,
+      "filterFrame": 14.600000023841858
+    },
+    {
+      "block": 12,
+      "name": "d3",
+      "navigation": 27.5,
+      "mount": 12.100000023841858,
+      "filter": 5.100000023841858,
+      "mountFrame": 12.300000011920929,
+      "filterFrame": 15.300000011920929
+    },
+    {
+      "block": 12,
+      "name": "react",
+      "navigation": 46,
+      "mount": 13.800000011920929,
+      "filter": 4.800000011920929,
+      "mountFrame": 13.899999976158142,
+      "filterFrame": 16
+    },
+    {
+      "block": 12,
+      "name": "element",
+      "navigation": 30.5,
+      "mount": 11.100000023841858,
+      "filter": 2.899999976158142,
+      "mountFrame": 11.100000023841858,
+      "filterFrame": 9
+    },
+    {
+      "block": 12,
+      "name": "openui",
+      "navigation": 77.80000001192093,
+      "mount": 18.69999998807907,
+      "filter": 4.200000047683716,
+      "mountFrame": 18.799999952316284,
+      "filterFrame": 16.200000047683716
+    },
+    {
+      "block": 12,
+      "name": "preact",
+      "navigation": 28.69999998807907,
+      "mount": 10.199999988079071,
+      "filter": 4.399999976158142,
+      "mountFrame": 10.399999976158142,
+      "filterFrame": 16.19999998807907
+    },
+    {
+      "block": 13,
+      "name": "d3",
+      "navigation": 28.600000023841858,
+      "mount": 12.600000023841858,
+      "filter": 5,
+      "mountFrame": 12.700000047683716,
+      "filterFrame": 13.5
+    },
+    {
+      "block": 13,
+      "name": "openui",
+      "navigation": 73.59999996423721,
+      "mount": 17.099999964237213,
+      "filter": 4.400000035762787,
+      "mountFrame": 17.30000001192093,
+      "filterFrame": 10.700000047683716
+    },
+    {
+      "block": 13,
+      "name": "element",
+      "navigation": 28.399999976158142,
+      "mount": 11,
+      "filter": 3.099999964237213,
+      "mountFrame": 11,
+      "filterFrame": 11.300000011920929
+    },
+    {
+      "block": 13,
+      "name": "preact",
+      "navigation": 25.400000035762787,
+      "mount": 11.300000011920929,
+      "filter": 4.5,
+      "mountFrame": 11.399999976158142,
+      "filterFrame": 16.400000035762787
+    },
+    {
+      "block": 13,
+      "name": "react",
+      "navigation": 41.89999997615814,
+      "mount": 13.099999964237213,
+      "filter": 4.899999976158142,
+      "mountFrame": 13.299999952316284,
+      "filterFrame": 10.699999988079071
+    },
+    {
+      "block": 14,
+      "name": "d3",
+      "navigation": 26.399999976158142,
+      "mount": 11.600000023841858,
+      "filter": 4.699999988079071,
+      "mountFrame": 11.700000047683716,
+      "filterFrame": 10.299999952316284
+    },
+    {
+      "block": 14,
+      "name": "element",
+      "navigation": 25.899999976158142,
+      "mount": 9.199999988079071,
+      "filter": 2.699999988079071,
+      "mountFrame": 9.300000011920929,
+      "filterFrame": 14.5
+    },
+    {
+      "block": 14,
+      "name": "react",
+      "navigation": 43.40000003576279,
+      "mount": 13.100000023841858,
+      "filter": 4.800000011920929,
+      "mountFrame": 13.300000011920929,
+      "filterFrame": 18.100000023841858
+    },
+    {
+      "block": 14,
+      "name": "openui",
+      "navigation": 70.19999998807907,
+      "mount": 17.80000001192093,
+      "filter": 4.5,
+      "mountFrame": 17.900000035762787,
+      "filterFrame": 10.600000023841858
+    },
+    {
+      "block": 14,
+      "name": "preact",
+      "navigation": 26.400000035762787,
+      "mount": 9,
+      "filter": 4,
+      "mountFrame": 9.199999988079071,
+      "filterFrame": 16.899999976158142
+    },
+    {
+      "block": 15,
+      "name": "react",
+      "navigation": 44.59999996423721,
+      "mount": 13.399999976158142,
+      "filter": 4.899999976158142,
+      "mountFrame": 13.5,
+      "filterFrame": 17.599999964237213
+    },
+    {
+      "block": 15,
+      "name": "d3",
+      "navigation": 31.900000035762787,
+      "mount": 12.5,
+      "filter": 4.699999988079071,
+      "mountFrame": 12.5,
+      "filterFrame": 12.199999988079071
+    },
+    {
+      "block": 15,
+      "name": "element",
+      "navigation": 31.399999976158142,
+      "mount": 11.399999976158142,
+      "filter": 3.199999988079071,
+      "mountFrame": 11.5,
+      "filterFrame": 9.699999988079071
+    },
+    {
+      "block": 15,
+      "name": "openui",
+      "navigation": 76.60000002384186,
+      "mount": 18.400000035762787,
+      "filter": 5.100000023841858,
+      "mountFrame": 18.600000023841858,
+      "filterFrame": 17.5
+    },
+    {
+      "block": 15,
+      "name": "preact",
+      "navigation": 23.899999976158142,
+      "mount": 10.199999988079071,
+      "filter": 4.399999976158142,
+      "mountFrame": 10.300000011920929,
+      "filterFrame": 10.199999988079071
+    },
+    {
+      "block": 16,
+      "name": "d3",
+      "navigation": 32,
+      "mount": 13.199999988079071,
+      "filter": 5,
+      "mountFrame": 13.400000035762787,
+      "filterFrame": 11.300000011920929
+    },
+    {
+      "block": 16,
+      "name": "openui",
+      "navigation": 76.59999996423721,
+      "mount": 18.5,
+      "filter": 4.300000011920929,
+      "mountFrame": 18.69999998807907,
+      "filterFrame": 10.5
+    },
+    {
+      "block": 16,
+      "name": "preact",
+      "navigation": 31.30000001192093,
+      "mount": 11.600000023841858,
+      "filter": 4.699999988079071,
+      "mountFrame": 11.800000011920929,
+      "filterFrame": 12.900000035762787
+    },
+    {
+      "block": 16,
+      "name": "element",
+      "navigation": 26.30000001192093,
+      "mount": 10.900000035762787,
+      "filter": 3.099999964237213,
+      "mountFrame": 11,
+      "filterFrame": 11.800000011920929
+    },
+    {
+      "block": 16,
+      "name": "react",
+      "navigation": 44.89999997615814,
+      "mount": 13.899999976158142,
+      "filter": 5.100000023841858,
+      "mountFrame": 14.199999988079071,
+      "filterFrame": 15.699999988079071
+    },
+    {
+      "block": 17,
+      "name": "element",
+      "navigation": 28.30000001192093,
+      "mount": 10.600000023841858,
+      "filter": 2.899999976158142,
+      "mountFrame": 10.700000047683716,
+      "filterFrame": 12.300000011920929
+    },
+    {
+      "block": 17,
+      "name": "preact",
+      "navigation": 30.900000035762787,
+      "mount": 11.5,
+      "filter": 4.700000047683716,
+      "mountFrame": 11.599999964237213,
+      "filterFrame": 14.300000011920929
+    },
+    {
+      "block": 17,
+      "name": "d3",
+      "navigation": 28.69999998807907,
+      "mount": 13,
+      "filter": 5.299999952316284,
+      "mountFrame": 13.100000023841858,
+      "filterFrame": 16.299999952316284
+    },
+    {
+      "block": 17,
+      "name": "openui",
+      "navigation": 71.80000001192093,
+      "mount": 17.80000001192093,
+      "filter": 4.199999988079071,
+      "mountFrame": 17.900000035762787,
+      "filterFrame": 10.199999988079071
+    },
+    {
+      "block": 17,
+      "name": "react",
+      "navigation": 41.69999998807907,
+      "mount": 12.399999976158142,
+      "filter": 4.600000023841858,
+      "mountFrame": 12.5,
+      "filterFrame": 10.200000047683716
+    },
+    {
+      "block": 18,
+      "name": "d3",
+      "navigation": 25.30000001192093,
+      "mount": 11.200000047683716,
+      "filter": 5.100000023841858,
+      "mountFrame": 11.300000011920929,
+      "filterFrame": 10.5
+    },
+    {
+      "block": 18,
+      "name": "preact",
+      "navigation": 25.299999952316284,
+      "mount": 10.799999952316284,
+      "filter": 4.5,
+      "mountFrame": 10.799999952316284,
+      "filterFrame": 19.799999952316284
+    },
+    {
+      "block": 18,
+      "name": "element",
+      "navigation": 23,
+      "mount": 8.799999952316284,
+      "filter": 3,
+      "mountFrame": 8.899999976158142,
+      "filterFrame": 14.400000035762787
+    },
+    {
+      "block": 18,
+      "name": "react",
+      "navigation": 43.200000047683716,
+      "mount": 12.400000035762787,
+      "filter": 5,
+      "mountFrame": 12.5,
+      "filterFrame": 10.900000035762787
+    },
+    {
+      "block": 18,
+      "name": "openui",
+      "navigation": 80.40000003576279,
+      "mount": 18.200000047683716,
+      "filter": 4.899999976158142,
+      "mountFrame": 18.400000035762787,
+      "filterFrame": 11.100000023841858
+    },
+    {
+      "block": 19,
+      "name": "react",
+      "navigation": 43.5,
+      "mount": 11.199999988079071,
+      "filter": 5.199999988079071,
+      "mountFrame": 11.300000011920929,
+      "filterFrame": 11.199999988079071
+    },
+    {
+      "block": 19,
+      "name": "d3",
+      "navigation": 29.100000023841858,
+      "mount": 12.900000035762787,
+      "filter": 10.199999988079071,
+      "mountFrame": 12.900000035762787,
+      "filterFrame": 23.399999976158142
+    },
+    {
+      "block": 19,
+      "name": "element",
+      "navigation": 26.5,
+      "mount": 11.300000011920929,
+      "filter": 3,
+      "mountFrame": 11.5,
+      "filterFrame": 16.399999976158142
+    },
+    {
+      "block": 19,
+      "name": "openui",
+      "navigation": 77.30000001192093,
+      "mount": 18,
+      "filter": 4.800000011920929,
+      "mountFrame": 18.19999998807907,
+      "filterFrame": 18.200000047683716
+    },
+    {
+      "block": 19,
+      "name": "preact",
+      "navigation": 30.5,
+      "mount": 11.300000011920929,
+      "filter": 4.600000023841858,
+      "mountFrame": 11.400000035762787,
+      "filterFrame": 14.100000023841858
+    }
+  ]
+}

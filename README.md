@@ -17,9 +17,11 @@ const frame = prepareDashboard(survey, [{ samples: 64 }, { samples: 59 }])
 console.log(frame.panels[0].value) // 123
 ```
 
-![Median burst-to-DOM-commit time in milliseconds, lower is better. Dashboard element 1.00, Preact 1.40, React 1.65, OpenUI 1.95, D3 2.75.](docs/assets/burst-commit.png)
+![Load a 12-panel dashboard, median milliseconds to DOM commit: effectui-dashboard 27.90, Preact 28.10, D3 29.00, React 44.70, OpenUI 76.45. Lower is better.](docs/assets/dashboard-load.png)
 
-Five standalone renderers updated the same 12-panel dashboard. Each median covers 36 bursts of 32 readings in one fixed-order, traced run of headless Chrome 158.0.8127.88 on an Apple M3 Pro. Timing includes packet handling, projection and DOM writes. Screen presentation and full Effect UI host performance were unmeasured. [Raw samples](benchmarks/results-traverse-chrome.json) · [Method and output checks](benchmarks/REPORT.md)
+![Switch stations, median milliseconds to DOM commit: effectui-dashboard 3.05, Preact 4.60, D3 5.10, React 4.90, OpenUI 4.45. Lower is better.](docs/assets/station-switch.png)
+
+Five standalone renderers loaded the same 12 panels with 10,000 readings, then filtered to 3,333 readings for one station. Each median covers 20 fresh headless Chrome runs per renderer on an Apple M3 Pro. Load includes local assets and setup. Both timings end at DOM commit and exclude network delivery, the Effect UI application host, and screen presentation. [Method, p95s and reproduction](benchmarks/full-dashboard/README.md) · [Raw samples](benchmarks/full-dashboard/results.json)
 
 **[Demo](examples/run-health/preview.html)** · [Quickstart](docs/quickstart.md) · [Authoring guide](docs/authoring.md) · [Style guide](docs/style-guide.md) · [Live data and custom charts](docs/live-and-custom.md) · [Effect UI integration](docs/effect-ui.md) · [Benchmarks](benchmarks/REPORT.md)
 

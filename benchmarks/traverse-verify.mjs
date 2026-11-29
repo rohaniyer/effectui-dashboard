@@ -31,7 +31,8 @@ function checkSeries(section, panel) {
   let caption
   if (panel.kind === "heatmap") {
     equal(contents(section, ".dashboard-heat-scale"), [formatted(panel.low) + " – " + formatted(panel.high) + " " + panel.measure], "heat scale")
-    caption = panel.items[0].label + " – " + panel.items.at(-1).label
+    caption = panel.items[0].label + " – " + panel.items.at(-1).label +
+      (panel.rowCount > panel.items.length ? " · latest " + panel.items.length + " of " + panel.rowCount : "")
   } else {
     equal(contents(section, ".dashboard-category"), panel.items.map(item => String(item.label)), "category labels")
     equal(contents(section, ".dashboard-value"), panel.items.map(item => formatted(item.value)), "category values")
